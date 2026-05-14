@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="#7F871A06"
+    tools:context=".CourseShow">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:gravity="center_horizontal"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20pt"
+        android:text="COURSE"
+        android:textSize="60sp"
+        android:textColor="#6F0802"
+        android:textStyle="bold"
+        />
+    <ListView
+        android:id="@+id/courseListView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#000000"
+        android:dividerHeight="2dp"
+        />
+    <Button
+        android:id="@+id/courseshowbtnid"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Add Course"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:textColor="#7C0303"
+        android:backgroundTint="#040404"
+        android:layout_margin="5dp"/>
+
+</LinearLayout>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="#7F871A06"
+    tools:context=".TeacherAdd">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:gravity="center_horizontal"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="50pt"
+        android:text="TEACHER"
+        android:textSize="60sp"
+        android:textColor="#6F0802"
+        android:textStyle="bold"
+        />
+
+        <TextView
+            android:layout_gravity="left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Name : "
+            android:textStyle="bold"
+            android:textSize="25dp"
+            />
+
+        <EditText
+            android:id="@+id/teachernameid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Name"
+            android:inputType="text"
+            android:textSize="25dp"
+            android:backgroundTint="#6A0404"
+            />
+
+        <TextView
+            android:layout_marginTop="10dp"
+            android:layout_gravity="left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Short Name : "
+            android:textStyle="bold"
+            android:textSize="25dp"
+            />
+
+        <EditText
+            android:id="@+id/teachershortnameid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Short Name"
+            android:inputType="text"
+            android:textSize="25dp"
+            android:backgroundTint="#6A0404"
+            />
+
+
+        <TextView
+            android:layout_marginTop="10dp"
+            android:layout_gravity="left"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Phone : "
+            android:textStyle="bold"
+            android:textSize="25dp"
+            />
+
+        <EditText
+            android:id="@+id/teacherphoneid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Phone no"
+            android:inputType="phone"
+            android:textSize="25dp"
+            android:backgroundTint="#6A0404"
+            />
+
+    <Button
+    android:id="@+id/teacheraddbtnid"
+    android:layout_width="match_parent"
+    android:layout_height="60dp"
+    android:backgroundTint="#040404"
+    android:textColor="#7C0303"
+    android:text="Add Teacher"
+    android:textStyle="bold"
+    android:layout_marginTop="80dp"
+    android:textSize="25sp"
+    />
+
+
+</LinearLayout>

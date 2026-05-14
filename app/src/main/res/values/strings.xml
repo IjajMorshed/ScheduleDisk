@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ScheduleDisk</string>
+    <string name="title_activity_teacher_show">TeacherShow</string>
+</resources>

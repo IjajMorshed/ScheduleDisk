@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#7F871A06"
+    android:gravity="center"
+    tools:context=".MainActivity">
+
+    <TextView
+
+        android:layout_width="match_parent"
+        android:gravity="center_horizontal"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="50pt"
+        android:text="ScheduleDisk"
+        android:textSize="60sp"
+        android:textColor="#6F0802"
+        android:textStyle="bold"
+        />
+
+    <Button
+        android:id="@+id/teacherbtnid"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:backgroundTint="#040404"
+        android:textColor="#7C0303"
+        android:text="Teacher"
+        android:textStyle="bold"
+        android:layout_margin="5dp"
+        android:textSize="25sp"
+        />
+    <Button
+        android:id="@+id/coursebtnid"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:backgroundTint="#040404"
+        android:textColor="#7C0303"
+        android:text="Course"
+        android:textStyle="bold"
+        android:layout_margin="5dp"
+        android:textSize="25sp"
+        />
+    <Button
+        android:id="@+id/batchbtnid"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:backgroundTint="#040404"
+        android:textColor="#7C0303"
+        android:text="Batch"
+        android:textStyle="bold"
+        android:layout_margin="5dp"
+        android:textSize="25sp"
+        />
+    <Button
+        android:id="@+id/classroombtnid"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:backgroundTint="#040404"
+        android:textColor="#7C0303"
+        android:text="Classroom"
+        android:layout_margin="5dp"
+        android:textSize="25sp"
+        />
+    <Button
+        android:id="@+id/createroutinebtnid"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:backgroundTint="#040404"
+        android:textColor="#7C0303"
+        android:text="Create Routine"
+        android:textStyle="bold"
+        android:layout_margin="5dp"
+        android:textSize="25sp"
+        />
+
+
+
+</LinearLayout>

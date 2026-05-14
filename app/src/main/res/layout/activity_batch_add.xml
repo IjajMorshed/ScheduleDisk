@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="#7F871A06"
+    tools:context=".BatchAdd">
+
+    <TextView
+
+        android:layout_width="match_parent"
+        android:gravity="center_horizontal"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="50pt"
+        android:text="BATCH"
+        android:textSize="60sp"
+        android:textColor="#6F0802"
+        android:textStyle="bold"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_margin="5dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Batch No : "
+            android:textStyle="bold"
+            android:textSize="25dp"
+            />
+
+        <EditText
+            android:id="@+id/batchnoid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="13"
+            android:inputType="text"
+            android:textSize="25dp"
+            android:backgroundTint="#6A0404"
+            />
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_margin="5dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Session : "
+            android:textStyle="bold"
+            android:textSize="25dp"
+            />
+
+        <EditText
+            android:id="@+id/sessionid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="2021-2022"
+            android:inputType="text"
+            android:textSize="25dp"
+            android:backgroundTint="#6A0404"
+            />
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/batchaddbtnid"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:backgroundTint="#040404"
+        android:textColor="#7C0303"
+        android:text="Add Batch"
+        android:textStyle="bold"
+        android:layout_marginTop="80dp"
+        android:textSize="25sp"
+        />
+
+</LinearLayout>
