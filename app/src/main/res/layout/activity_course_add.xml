@@ -7,95 +7,93 @@
     android:layout_height="match_parent"
     android:gravity="center"
     android:orientation="vertical"
-    android:background="#7F871A06"
+    android:background="@drawable/bg_gradient"
     tools:context=".CourseAdd">
 
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="60pt">
+
+        <ImageView
+            android:layout_marginLeft="20dp"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/course"/>
+
+        <TextView
+            android:paddingRight="30dp"
+            android:layout_width="match_parent"
+            android:gravity="center_horizontal"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10pt"
+            android:text="COURSE"
+            android:textSize="60sp"
+            android:textColor="#6F0802"
+            android:textStyle="bold"
+            />
+
+    </LinearLayout>
+
+
     <TextView
-
-        android:layout_width="match_parent"
-        android:gravity="center_horizontal"
+        android:layout_gravity="left"
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="50pt"
-        android:text="COURSE"
-        android:textSize="60sp"
-        android:textColor="#6F0802"
+        android:text="Course Name : "
         android:textStyle="bold"
+        android:textSize="25dp"
         />
-    <LinearLayout
+
+    <EditText
+        android:id="@+id/coursenameid"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:layout_margin="5dp">
+        android:hint="Enter Course Name"
+        android:inputType="text"
+        android:textSize="25dp"
+        android:backgroundTint="#6A0404"
+        />
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Course Name : "
-            android:textStyle="bold"
-            android:textSize="25dp"
-            />
 
-        <EditText
-            android:id="@+id/coursenameid"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Enter Course Name"
-            android:inputType="text"
-            android:textSize="25dp"
-            android:backgroundTint="#6A0404"
-            />
+    <TextView
+        android:layout_gravity="left"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Course Code : "
+        android:textStyle="bold"
+        android:textSize="25dp"
+        />
 
-    </LinearLayout>
-    <LinearLayout
+    <EditText
+        android:id="@+id/coursecodeid"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:layout_margin="5dp">
+        android:hint="Enter Course Code"
+        android:inputType="text"
+        android:textSize="25dp"
+        android:backgroundTint="#6A0404"
+        />
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Course Code : "
-            android:textStyle="bold"
-            android:textSize="25dp"
-            />
+    <TextView
+        android:layout_gravity="left"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Course Credit: "
+        android:textStyle="bold"
+        android:textSize="25dp"
+        />
 
-        <EditText
-            android:id="@+id/coursecodeid"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Enter Course Code"
-            android:inputType="text"
-            android:textSize="25dp"
-            android:backgroundTint="#6A0404"
-            />
-
-    </LinearLayout>
-    <LinearLayout
+    <EditText
+        android:layout_marginBottom="25dp"
+        android:id="@+id/coursecreditid"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:layout_margin="5dp">
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Course Credit: "
-            android:textStyle="bold"
-            android:textSize="25dp"
-            />
-
-        <EditText
-            android:id="@+id/coursecreditid"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Enter Course Credit"
-            android:inputType="numberDecimal"
-            android:textSize="25dp"
-            android:backgroundTint="#6A0404"
-            />
-
-    </LinearLayout>
+        android:hint="Enter Course Credit"
+        android:inputType="numberDecimal"
+        android:textSize="25dp"
+        android:backgroundTint="#6A0404"
+        />
 
     <Button
         android:id="@+id/courseaddbtnid"

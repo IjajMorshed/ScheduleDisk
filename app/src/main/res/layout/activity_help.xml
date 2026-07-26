@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- Fixed Title -->
+    <TextView
+        android:layout_marginTop="54dp"
+        android:id="@+id/tvTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="ScheduleDisk Help"
+        android:textStyle="bold"
+        android:textSize="24sp"
+        android:gravity="center"
+        android:background="#1976D2"
+        android:textColor="#FFFFFF" />
+
+    <!-- Scrollable Help Text -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:id="@+id/tvHelp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:textSize="16sp"
+            android:lineSpacingExtra="8dp" />
+
+    </ScrollView>
+
+</LinearLayout>

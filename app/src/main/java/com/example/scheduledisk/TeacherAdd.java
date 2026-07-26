@@ -23,6 +23,13 @@ public class TeacherAdd extends AppCompatActivity implements View.OnClickListene
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_teacher_add);
+
+        if (getSupportActionBar() != null) {
+            getSupportActionBar().setTitle("Teacher Add");
+            getSupportActionBar().setDisplayHomeAsUpEnabled(true);
+            getSupportActionBar().setDisplayShowHomeEnabled(true);
+        }
+
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
@@ -58,8 +65,6 @@ public class TeacherAdd extends AppCompatActivity implements View.OnClickListene
             shortnameet.setText("");
             phoneet.setText("");
 
-            Intent intent = new Intent(TeacherAdd.this, TeacherShow.class);
-            startActivity(intent);
         }
     }
 }

@@ -1,9 +1,16 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.ScheduleDisk" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+
+    <style name="Base.Theme.ScheduleDisk" parent="Theme.Material3.DayNight">
+        <item name="windowActionModeOverlay">true</item>
+
+        <!-- ActionBar color -->
+        <item name="colorSurface">#715250</item>
+        <item name="colorSurfaceContainer">#CC6B5A</item>
+
+        <!-- Title and icon color -->
+        <item name="android:textColorPrimary">#000000</item>
     </style>
 
     <style name="Theme.ScheduleDisk" parent="Base.Theme.ScheduleDisk" />
+
 </resources>

@@ -7,95 +7,51 @@
     android:layout_height="match_parent"
     android:gravity="center"
     android:orientation="vertical"
-    android:background="#7F871A06"
+    android:background="@drawable/bg_gradient"
     tools:context=".ClassroomAdd">
 
+    <LinearLayout
+        android:layout_marginBottom="200dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:paddingTop="5dp"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/classroom"/>
+
+        <TextView
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:gravity="center_horizontal"
+            android:layout_height="wrap_content"
+            android:text="CLASSROOM"
+            android:textSize="53sp"
+            android:textColor="#6F0802"
+            android:textStyle="bold"
+            />
+
+    </LinearLayout>
     <TextView
-
-        android:layout_width="match_parent"
-        android:gravity="center_horizontal"
+        android:layout_gravity="left"
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="50pt"
-        android:text="CLASSROOM"
-        android:textSize="60sp"
-        android:textColor="#6F0802"
+        android:text="Classroom Name : "
         android:textStyle="bold"
+        android:textSize="25dp"
         />
-    <LinearLayout
+
+    <EditText
+        android:layout_marginBottom="80dp"
+        android:id="@+id/classroomnameid"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:layout_margin="5dp">
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Classroom Name : "
-            android:textStyle="bold"
-            android:textSize="25dp"
-            />
-
-        <EditText
-            android:id="@+id/classroomnameid"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="SWL-1"
-            android:inputType="text"
-            android:textSize="25dp"
-            android:backgroundTint="#6A0404"
-            />
-
-    </LinearLayout>
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:layout_margin="5dp">
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Class Start Time : "
-            android:textStyle="bold"
-            android:textSize="25dp"
-            />
-
-        <EditText
-            android:id="@+id/classstarttimeid"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="8.30"
-            android:inputType="numberDecimal"
-            android:textSize="25dp"
-            android:backgroundTint="#6A0404"
-            />
-
-    </LinearLayout>
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:layout_margin="5dp">
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Class End Time: "
-            android:textStyle="bold"
-            android:textSize="25dp"
-            />
-
-        <EditText
-            android:id="@+id/classendtimeid"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="3.30"
-            android:inputType="numberDecimal"
-            android:textSize="25dp"
-            android:backgroundTint="#6A0404"
-            />
-
-    </LinearLayout>
+        android:hint="SWL-1"
+        android:inputType="text"
+        android:textSize="25dp"
+        android:backgroundTint="#6A0404"
+        />
 
     <Button
         android:id="@+id/classroomaddbtnid"

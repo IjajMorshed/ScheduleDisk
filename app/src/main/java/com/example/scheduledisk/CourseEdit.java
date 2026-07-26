@@ -24,6 +24,12 @@ public class CourseEdit extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_course_edit);
 
+        if (getSupportActionBar() != null) {
+            getSupportActionBar().setTitle("Course Edit");
+            getSupportActionBar().setDisplayHomeAsUpEnabled(true);
+            getSupportActionBar().setDisplayShowHomeEnabled(true);
+        }
+
         db = new CourseDB(this);
 
         // VIEW

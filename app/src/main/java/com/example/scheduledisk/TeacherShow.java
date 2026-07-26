@@ -30,11 +30,19 @@ public class TeacherShow extends AppCompatActivity implements View.OnClickListen
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_teacher_show);
 
+        if (getSupportActionBar() != null) {
+            getSupportActionBar().setTitle("Teacher List");
+            getSupportActionBar().setDisplayHomeAsUpEnabled(true);
+            getSupportActionBar().setDisplayShowHomeEnabled(true);
+        }
+
+
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+
 
         teacheradd = findViewById(R.id.teachershowbtnid);
         listView = findViewById(R.id.teacherListView);
@@ -102,6 +110,7 @@ public class TeacherShow extends AppCompatActivity implements View.OnClickListen
 
             startActivity(intent);
         });
+
     }
 
     @Override
@@ -111,5 +120,6 @@ public class TeacherShow extends AppCompatActivity implements View.OnClickListen
             startActivity(intent);
         }
     }
+
 
 }

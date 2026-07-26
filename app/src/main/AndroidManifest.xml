@@ -6,31 +6,73 @@
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@drawable/sdlogo"
         android:label="@string/app_name"
-        android:roundIcon="@mipmap/ic_launcher_round"
+        android:roundIcon="@drawable/sdlogo"
         android:supportsRtl="true"
         android:theme="@style/Theme.ScheduleDisk">
         <activity
+            android:name=".Feedback"
+            android:exported="false"
+            android:parentActivityName=".MainActivity"
+            android:screenOrientation="portrait">
+
+        </activity>
+        <activity
+            android:name=".Help"
+            android:exported="false"
+            android:parentActivityName=".MainActivity"
+            android:screenOrientation="portrait"></activity>
+        <activity
+            android:name=".ClassroomShow"
+            android:exported="false"
+            android:parentActivityName=".MainActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ClassroomEdit"
+            android:exported="false"
+            android:parentActivityName=".ClassroomShow"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".BatchShow"
+            android:exported="false"
+            android:parentActivityName=".MainActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".BatchEdit"
+            android:exported="false"
+            android:parentActivityName=".BatchShow"
+            android:screenOrientation="portrait" />
+        <activity
             android:name=".CreateRoutine"
-            android:exported="false" />
+            android:exported="false"
+            android:screenOrientation="landscape" />
         <activity
             android:name=".CourseEdit"
-            android:exported="false" />
+            android:exported="false"
+            android:parentActivityName=".CourseShow"
+            android:screenOrientation="portrait" />
         <activity
             android:name=".CourseShow"
-            android:exported="false" />
+            android:exported="false"
+            android:parentActivityName=".ClassroomShow"
+            android:screenOrientation="portrait" />
         <activity
             android:name=".TeacherEdit"
-            android:exported="false" />
+            android:exported="false"
+            android:parentActivityName=".TeacherShow"
+            android:screenOrientation="portrait" />
         <activity
             android:name=".TeacherShow"
             android:exported="false"
             android:label="@string/title_activity_teacher_show"
+            android:parentActivityName=".MainActivity"
+            android:screenOrientation="portrait"
             android:theme="@style/Theme.ScheduleDisk" />
         <activity
             android:name=".MainActivity"
-            android:exported="true">
+            android:exported="true"
+            android:screenOrientation="portrait">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
@@ -39,16 +81,24 @@
         </activity>
         <activity
             android:name=".TeacherAdd"
-            android:exported="false" />
+            android:exported="false"
+            android:parentActivityName=".TeacherShow"
+            android:screenOrientation="portrait" />
         <activity
             android:name=".CourseAdd"
-            android:exported="false" />
+            android:exported="false"
+            android:parentActivityName=".CourseShow"
+            android:screenOrientation="portrait" />
         <activity
             android:name=".BatchAdd"
-            android:exported="false" />
+            android:exported="false"
+            android:parentActivityName=".BatchShow"
+            android:screenOrientation="portrait" />
         <activity
             android:name=".ClassroomAdd"
-            android:exported="false" />
+            android:exported="false"
+            android:parentActivityName=".ClassroomShow"
+            android:screenOrientation="portrait" />
     </application>
 
 </manifest>

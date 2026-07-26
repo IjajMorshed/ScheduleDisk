@@ -6,16 +6,22 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="#7F871A06"
+    android:background="@drawable/bg_gradient"
     android:gravity="center"
     tools:context=".MainActivity">
+    
+    <ImageView
+        android:layout_width="230dp"
+        android:layout_height="230dp"
+        android:src="@drawable/sdlogo"/>
+
 
     <TextView
 
         android:layout_width="match_parent"
         android:gravity="center_horizontal"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="50pt"
+        android:layout_marginBottom="10pt"
         android:text="ScheduleDisk"
         android:textSize="60sp"
         android:textColor="#6F0802"
@@ -66,6 +72,7 @@
         android:textSize="25sp"
         />
     <Button
+        android:layout_marginBottom="150dp"
         android:id="@+id/createroutinebtnid"
         android:layout_width="match_parent"
         android:layout_height="100dp"

@@ -7,19 +7,32 @@
     android:layout_height="match_parent"
     android:gravity="center"
     android:orientation="vertical"
-    android:background="#7F871A06"
+    android:background="@drawable/bg_gradient"
     tools:context=".TeacherShow">
 
-    <TextView
+    <LinearLayout
         android:layout_width="match_parent"
-        android:gravity="center_horizontal"
-        android:layout_height="wrap_content"
-        android:layout_marginBottom="20pt"
-        android:text="TEACHER"
-        android:textSize="60sp"
-        android:textColor="#6F0802"
-        android:textStyle="bold"
-        />
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/teacher"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:gravity="center_horizontal"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10pt"
+            android:text="TEACHER"
+            android:textSize="60sp"
+            android:textColor="#6F0802"
+            android:textStyle="bold"
+            />
+
+    </LinearLayout>
+
+
     <ListView
         android:id="@+id/teacherListView"
         android:layout_width="match_parent"

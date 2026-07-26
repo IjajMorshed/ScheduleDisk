@@ -1,0 +1,105 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+
+    android:layout_width="match_parent"
+    android:gravity="center"
+    android:background="@drawable/bg_gradient"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_marginBottom="60pt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:paddingTop="5dp"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/batch"/>
+
+        <TextView
+            android:paddingRight="50dp"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:gravity="center_horizontal"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10pt"
+            android:text="BATCH"
+            android:textSize="60sp"
+            android:textColor="#6F0802"
+            android:textStyle="bold"
+            />
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_gravity="left"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Batch No : "
+        android:textStyle="bold"
+        android:textSize="25dp"
+        />
+
+    <EditText
+        android:id="@+id/batchnoid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="13"
+        android:inputType="text"
+        android:textSize="25dp"
+        android:backgroundTint="#6A0404"
+        />
+
+    <TextView
+        android:layout_gravity="left"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Session : "
+        android:textStyle="bold"
+        android:textSize="25dp"
+        />
+
+    <EditText
+        android:layout_marginBottom="30dp"
+        android:id="@+id/sessionid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="2021-2022"
+        android:inputType="text"
+        android:textSize="25dp"
+        android:backgroundTint="#6A0404"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="50pt">
+
+        <Button
+            android:id="@+id/updateBtn"
+            android:text="Update"
+            android:layout_marginRight="15dp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:backgroundTint="#040404"
+            android:textColor="#7C0303"
+            android:textStyle="bold"
+            android:textSize="25sp"/>
+
+        <Button
+            android:id="@+id/deleteBtn"
+            android:text="Delete"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:backgroundTint="#040404"
+            android:textColor="#7C0303"
+            android:textStyle="bold"
+            android:textSize="25sp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -2,10 +2,14 @@ package com.example.scheduledisk;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.view.Menu;
+import android.view.MenuInflater;
+import android.view.MenuItem;
 import android.view.View;
 import android.widget.Button;
 
 import androidx.activity.EdgeToEdge;
+import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
@@ -19,6 +23,9 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_main);
+
+
+
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
@@ -49,16 +56,37 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
             startActivity(intent);
         }
         if(v.getId()==R.id.batchbtnid){
-            Intent intent=new Intent(MainActivity.this, BatchAdd.class);
+            Intent intent=new Intent(MainActivity.this, BatchShow.class);
             startActivity(intent);
         }
         if(v.getId()==R.id.classroombtnid){
-            Intent intent=new Intent(MainActivity.this, ClassroomAdd.class);
+            Intent intent=new Intent(MainActivity.this, ClassroomShow.class);
             startActivity(intent);
         }
         if(v.getId()==R.id.createroutinebtnid){
             Intent intent=new Intent(MainActivity.this, CreateRoutine.class);
             startActivity(intent);
         }
+    }
+
+    @Override
+    public boolean onCreateOptionsMenu(Menu menu) {
+        MenuInflater menuInflater = getMenuInflater();
+        menuInflater.inflate(R.menu.manu_items,menu);
+        return super.onCreateOptionsMenu(menu);
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(@NonNull MenuItem item) {
+        if(item.getItemId()==R.id.feetbackid){
+            Intent intent = new Intent(MainActivity.this, Feedback.class);
+            startActivity(intent);
+        }
+        else if(item.getItemId()==R.id.helpid){
+            Intent intent=new Intent(getApplicationContext(),Help.class);
+            startActivity(intent);
+        }
+
+        return super.onOptionsItemSelected(item);
     }
 }

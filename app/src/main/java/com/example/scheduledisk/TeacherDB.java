@@ -13,7 +13,7 @@ import androidx.annotation.Nullable;
 public class TeacherDB extends SQLiteOpenHelper {
     private static final String DATABASE_NAME="ScheduleDisk";
     private static final String TABLE_NAME="TeacherTable";
-    private static final int VERSION_NO=16;
+    private static final int VERSION_NO=17;
     private static final String ID="id";
     private static final String NAME="Name";
     private static final String SHORT_NAME="Short_Name";

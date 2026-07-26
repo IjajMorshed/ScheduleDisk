@@ -21,6 +21,12 @@ public class TeacherEdit extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_teacher_edit);
 
+        if (getSupportActionBar() != null) {
+            getSupportActionBar().setTitle("Teacher Edit");
+            getSupportActionBar().setDisplayHomeAsUpEnabled(true);
+            getSupportActionBar().setDisplayShowHomeEnabled(true);
+        }
+
         // MODEL
         db = new TeacherDB(this);
 

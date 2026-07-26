@@ -15,13 +15,20 @@ import androidx.core.view.WindowInsetsCompat;
 public class ClassroomAdd extends AppCompatActivity implements View.OnClickListener {
 
     ClassroomDB myDatabaseHelper;
-    EditText classroomnameet,classstarttimeet,classendtimeet;
+    EditText classroomnameet;
     Button classroomaddbtn;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_classroom_add);
+
+        if (getSupportActionBar() != null) {
+            getSupportActionBar().setTitle("Classroom Add");
+            getSupportActionBar().setDisplayHomeAsUpEnabled(true);
+            getSupportActionBar().setDisplayShowHomeEnabled(true);
+        }
+
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
@@ -32,8 +39,6 @@ public class ClassroomAdd extends AppCompatActivity implements View.OnClickListe
         myDatabaseHelper.getWritableDatabase();
 
         classroomnameet=(EditText) findViewById(R.id.classroomnameid);
-        classstarttimeet=(EditText) findViewById(R.id.classstarttimeid);
-        classendtimeet=(EditText) findViewById(R.id.classendtimeid);
 
         classroomaddbtn=(Button) findViewById(R.id.classroomaddbtnid);
 
@@ -43,11 +48,9 @@ public class ClassroomAdd extends AppCompatActivity implements View.OnClickListe
     @Override
     public void onClick(View v) {
         String classroom_name=classroomnameet.getText().toString();
-        String class_start_time=classstarttimeet.getText().toString();
-        String class_end_time=classendtimeet.getText().toString();
 
         if(v.getId()==R.id.classroomaddbtnid){
-            long rowid=myDatabaseHelper.insertData(classroom_name,class_start_time,class_end_time);
+            long rowid=myDatabaseHelper.insertData(classroom_name);
 
             if (rowid==-1){
                 Toast.makeText(getApplicationContext(),"Error!!!..Try Again",Toast.LENGTH_SHORT).show();
@@ -55,8 +58,7 @@ public class ClassroomAdd extends AppCompatActivity implements View.OnClickListe
                 Toast.makeText(getApplicationContext(),"Classroom Information is Added",Toast.LENGTH_SHORT).show();
             }
             classroomnameet.setText("");
-            classstarttimeet.setText("");
-            classendtimeet.setText("");
+
         }
     }
 }

@@ -7,71 +7,73 @@
     android:layout_height="match_parent"
     android:gravity="center"
     android:orientation="vertical"
-    android:background="#7F871A06"
+    android:background="@drawable/bg_gradient"
     tools:context=".BatchAdd">
 
-    <TextView
-
+    <LinearLayout
+        android:layout_marginBottom="60pt"
         android:layout_width="match_parent"
-        android:gravity="center_horizontal"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:paddingTop="5dp"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/batch"/>
+
+        <TextView
+            android:paddingRight="50pt"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:gravity="center_horizontal"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10pt"
+            android:text="BATCH"
+            android:textSize="60sp"
+            android:textColor="#6F0802"
+            android:textStyle="bold"
+            />
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_gravity="left"
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="50pt"
-        android:text="BATCH"
-        android:textSize="60sp"
-        android:textColor="#6F0802"
+        android:text="Batch No : "
         android:textStyle="bold"
+        android:textSize="25dp"
         />
 
-    <LinearLayout
+    <EditText
+        android:id="@+id/batchnoid"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:layout_margin="5dp">
+        android:hint="13"
+        android:inputType="text"
+        android:textSize="25dp"
+        android:backgroundTint="#6A0404"
+        />
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Batch No : "
-            android:textStyle="bold"
-            android:textSize="25dp"
-            />
+    <TextView
+        android:layout_gravity="left"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Session : "
+        android:textStyle="bold"
+        android:textSize="25dp"
+        />
 
-        <EditText
-            android:id="@+id/batchnoid"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="13"
-            android:inputType="text"
-            android:textSize="25dp"
-            android:backgroundTint="#6A0404"
-            />
-
-    </LinearLayout>
-    <LinearLayout
+    <EditText
+        android:layout_marginBottom="50dp"
+        android:id="@+id/sessionid"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:layout_margin="5dp">
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Session : "
-            android:textStyle="bold"
-            android:textSize="25dp"
-            />
-
-        <EditText
-            android:id="@+id/sessionid"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="2021-2022"
-            android:inputType="text"
-            android:textSize="25dp"
-            android:backgroundTint="#6A0404"
-            />
-
-    </LinearLayout>
+        android:hint="2021-2022"
+        android:inputType="text"
+        android:textSize="25dp"
+        android:backgroundTint="#6A0404"
+        />
 
     <Button
         android:id="@+id/batchaddbtnid"
